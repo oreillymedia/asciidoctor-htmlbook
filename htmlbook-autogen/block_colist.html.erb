@@ -37,7 +37,7 @@
 
 	#puts ""
 	chaptitle = chaptitle.to_s.gsub(/[^\w]/, '_').downcase
-	%><dt><a class="co" id="<%= %(callout_#{chaptitle}_#{refnum}) %>" href="<%= %(#co_#{chaptitle}_#{callout_id_to_point_to}) %>"><img src="<%= %(callouts/#{num}.png) %>" alt="<%= num %>"/></a></dt>
+	%><dt><a class="co" id="<%= %(callout_#{chaptitle}_#{refnum}) %>" href="<%= %(#co_#{chaptitle}_#{callout_id_to_point_to}) %>"><img src="<%= %(callouts/#{num}.svg) %>" alt="<%= num %>"/></a></dt>
 <dd><p><%= item.text %></p><% if item.blocks? %>
 <%= item.content %><% end %></dd>
 <% end %></dl>

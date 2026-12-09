@@ -574,13 +574,13 @@ Hello Again <2>
 		expect(html.xpath("//dl/dt[1]/a/@class").text).to eq("co")
 		expect(html.xpath("//dl/dt[1]/a/@href").text).to eq("#co_required_title_CO1-1")
 		expect(html.xpath("//dl/dt[1]/a/@id").text).to eq("callout_required_title_CO1-1")
-		expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.png")
+		expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.svg")
 		expect(html.xpath("//dl/dt[1]/a/img/@alt").text).to eq("1")
 
 		expect(html.xpath("//dl/dt[2]/a/@class").text).to eq("co")
 		expect(html.xpath("//dl/dt[2]/a/@href").text).to eq("#co_required_title_CO1-2")
 		expect(html.xpath("//dl/dt[2]/a/@id").text).to eq("callout_required_title_CO1-2")
-		expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.png")
+		expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.svg")
 		expect(html.xpath("//dl/dt[2]/a/img/@alt").text).to eq("2")
 		end
 
@@ -600,13 +600,13 @@ Hello Again <2>
 			expect(html.xpath("//dl/dt[1]/a/@class").text).to eq("co")
 			expect(html.xpath("//dl/dt[1]/a/@href").text).to eq("#co_required_title_CO1-1")
 			expect(html.xpath("//dl/dt[1]/a/@id").text).to eq("callout_required_title_CO1-1")
-			expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.png")
+			expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.svg")
 			expect(html.xpath("//dl/dt[1]/a/img/@alt").text).to eq("1")
 
 			expect(html.xpath("//dl/dt[2]/a/@class").text).to eq("co")
 			expect(html.xpath("//dl/dt[2]/a/@href").text).to eq("#co_required_title_CO1-3")
 			expect(html.xpath("//dl/dt[2]/a/@id").text).to eq("callout_required_title_CO1-2")
-			expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.png")
+			expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.svg")
 			expect(html.xpath("//dl/dt[2]/a/img/@alt").text).to eq("2")
 			end
 
@@ -626,13 +626,13 @@ What evs. <1>
 			expect(html.xpath("//dl/dt[1]/a/@class").text).to eq("co")
 			expect(html.xpath("//dl/dt[1]/a/@href").text).to eq("#co_required_title_CO1-2")
 			expect(html.xpath("//dl/dt[1]/a/@id").text).to eq("callout_required_title_CO1-1")
-			expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.png")
+			expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.svg")
 			expect(html.xpath("//dl/dt[1]/a/img/@alt").text).to eq("1")
 
 			expect(html.xpath("//dl/dt[2]/a/@class").text).to eq("co")
 			expect(html.xpath("//dl/dt[2]/a/@href").text).to eq("#co_required_title_CO1-1")
 			expect(html.xpath("//dl/dt[2]/a/@id").text).to eq("callout_required_title_CO1-2")
-			expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.png")
+			expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.svg")
 			expect(html.xpath("//dl/dt[2]/a/img/@alt").text).to eq("2")
 			end
 
@@ -652,13 +652,13 @@ Yeah me too. <2>
 			expect(html.xpath("//dl/dt[1]/a/@class").text).to eq("co")
 			expect(html.xpath("//dl/dt[1]/a/@href").text).to eq("#co_required_title_CO1-2")
 			expect(html.xpath("//dl/dt[1]/a/@id").text).to eq("callout_required_title_CO1-1")
-			expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.png")
+			expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.svg")
 			expect(html.xpath("//dl/dt[1]/a/img/@alt").text).to eq("1")
 
 			expect(html.xpath("//dl/dt[2]/a/@class").text).to eq("co")
 			expect(html.xpath("//dl/dt[2]/a/@href").text).to eq("#co_required_title_CO1-1")
 			expect(html.xpath("//dl/dt[2]/a/@id").text).to eq("callout_required_title_CO1-2")
-			expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.png")
+			expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.svg")
 			expect(html.xpath("//dl/dt[2]/a/img/@alt").text).to eq("2")
 			end
 
@@ -677,13 +677,13 @@ I suppose. <2>
 			expect(html.xpath("//dl/dt[1]/a/@class").text).to eq("co")
 			expect(html.xpath("//dl/dt[1]/a/@href").text).to eq("#co_required_title_CO1-1")
 			expect(html.xpath("//dl/dt[1]/a/@id").text).to eq("callout_required_title_CO1-1")
-			expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.png")
+			expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.svg")
 			expect(html.xpath("//dl/dt[1]/a/img/@alt").text).to eq("1")
 
 			expect(html.xpath("//dl/dt[2]/a/@class").text).to eq("co")
 			expect(html.xpath("//dl/dt[2]/a/@href").text).to eq("#co_required_title_CO1-2")
 			expect(html.xpath("//dl/dt[2]/a/@id").text).to eq("callout_required_title_CO1-2")
-			expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.png")
+			expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.svg")
 			expect(html.xpath("//dl/dt[2]/a/img/@alt").text).to eq("2")
 			end
 
@@ -699,13 +699,13 @@ Friends, Dean Roman, and countrymen. It's time for an IT meeting.
 			expect(html.xpath("//dl/dt[1]/a/@class").text).to eq("co")
 			expect(html.xpath("//dl/dt[1]/a/@href").text).to eq("#co_required_title_")
 			expect(html.xpath("//dl/dt[1]/a/@id").text).to eq("callout_required_title_")
-			expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.png")
+			expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.svg")
 			expect(html.xpath("//dl/dt[1]/a/img/@alt").text).to eq("1")
 
 			expect(html.xpath("//dl/dt[2]/a/@class").text).to eq("co")
 			expect(html.xpath("//dl/dt[2]/a/@href").text).to eq("#co_required_title_")
 			expect(html.xpath("//dl/dt[2]/a/@id").text).to eq("callout_required_title_")
-			expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.png")
+			expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.svg")
 			expect(html.xpath("//dl/dt[2]/a/img/@alt").text).to eq("2")
 		end
 
@@ -722,13 +722,13 @@ Friends, Dean Roman, and countrymen. It's time for an IT meeting.
 			expect(html.xpath("//dl/dt[1]/a/@class").text).to eq("co")
 			expect(html.xpath("//dl/dt[1]/a/@href").text).to eq("#co_required_title_")
 			expect(html.xpath("//dl/dt[1]/a/@id").text).to eq("callout_required_title_")
-			expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.png")
+			expect(html.xpath("//dl/dt[1]/a/img/@src").text).to eq("callouts/1.svg")
 			expect(html.xpath("//dl/dt[1]/a/img/@alt").text).to eq("1")
 
 			expect(html.xpath("//dl/dt[2]/a/@class").text).to eq("co")
 			expect(html.xpath("//dl/dt[2]/a/@href").text).to eq("#co_required_title_")
 			expect(html.xpath("//dl/dt[2]/a/@id").text).to eq("callout_required_title_")
-			expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.png")
+			expect(html.xpath("//dl/dt[2]/a/img/@src").text).to eq("callouts/2.svg")
 			expect(html.xpath("//dl/dt[2]/a/img/@alt").text).to eq("2")
 		end
 
@@ -748,13 +748,13 @@ Hello Again <2>
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@href").text).to eq("#callout_required_title_CO1-1")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@id").text).to eq("co_required_title_CO1-1")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@src").text).to eq("callouts/1.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@src").text).to eq("callouts/1.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@alt").text).to eq("1")
 
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@href").text).to eq("#callout_required_title_CO1-2")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@id").text).to eq("co_required_title_CO1-2")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@src").text).to eq("callouts/2.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@src").text).to eq("callouts/2.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@alt").text).to eq("2")
 		end
 
@@ -774,19 +774,19 @@ Hello THRICE <2>
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@href").text).to eq("#callout_required_title_CO1-1")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@id").text).to eq("co_required_title_CO1-1")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@src").text).to eq("callouts/1.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@src").text).to eq("callouts/1.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@alt").text).to eq("1")
 
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@href").text).to eq("#callout_required_title_CO1-2")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@id").text).to eq("co_required_title_CO1-2")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@src").text).to eq("callouts/2.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@src").text).to eq("callouts/2.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@alt").text).to eq("2")
 
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@href").text).to eq("#callout_required_title_CO1-2")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@id").text).to eq("co_required_title_CO1-3")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@src").text).to eq("callouts/2.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@src").text).to eq("callouts/2.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@alt").text).to eq("2")
 			end
 
@@ -809,25 +809,25 @@ What's in my head <1>
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@href").text).to eq("#callout_required_title_CO1-4")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@id").text).to eq("co_required_title_CO1-1")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@src").text).to eq("callouts/4.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@src").text).to eq("callouts/4.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@alt").text).to eq("4")
 
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@href").text).to eq("#callout_required_title_CO1-2")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@id").text).to eq("co_required_title_CO1-2")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@src").text).to eq("callouts/2.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@src").text).to eq("callouts/2.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@alt").text).to eq("2")
 
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@href").text).to eq("#callout_required_title_CO1-3")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@id").text).to eq("co_required_title_CO1-3")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@src").text).to eq("callouts/3.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@src").text).to eq("callouts/3.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@alt").text).to eq("3")
 
 			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/@href").text).to eq("#callout_required_title_CO1-1")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/@id").text).to eq("co_required_title_CO1-4")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/img/@src").text).to eq("callouts/1.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/img/@src").text).to eq("callouts/1.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/img/@alt").text).to eq("1")
 			end
 
@@ -849,25 +849,25 @@ What's in my head <1>
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@href").text).to eq("#callout_required_title_CO1-3")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@id").text).to eq("co_required_title_CO1-1")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@src").text).to eq("callouts/3.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@src").text).to eq("callouts/3.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@alt").text).to eq("3")
 
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@href").text).to eq("#callout_required_title_CO1-2")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@id").text).to eq("co_required_title_CO1-2")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@src").text).to eq("callouts/2.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@src").text).to eq("callouts/2.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@alt").text).to eq("2")
 
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@href").text).to eq("#callout_required_title_CO1-3")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@id").text).to eq("co_required_title_CO1-3")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@src").text).to eq("callouts/3.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@src").text).to eq("callouts/3.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@alt").text).to eq("3")
 
 			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/@href").text).to eq("#callout_required_title_CO1-1")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/@id").text).to eq("co_required_title_CO1-4")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/img/@src").text).to eq("callouts/1.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/img/@src").text).to eq("callouts/1.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/img/@alt").text).to eq("1")
 			end
 
@@ -888,19 +888,19 @@ nm nm, just pointing to an item that doesn't exist <3>
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@href").text).to eq("#callout_required_title_CO1-1")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@id").text).to eq("co_required_title_CO1-1")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@src").text).to eq("callouts/1.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@src").text).to eq("callouts/1.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@alt").text).to eq("1")
 
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@href").text).to eq("#callout_required_title_CO1-2")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@id").text).to eq("co_required_title_CO1-2")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@src").text).to eq("callouts/2.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@src").text).to eq("callouts/2.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@alt").text).to eq("2")
 
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@href").text).to eq("#callout_required_title_CO1-3")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@id").text).to eq("co_required_title_CO1-3")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@src").text).to eq("callouts/3.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@src").text).to eq("callouts/3.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@alt").text).to eq("3")
 			end
 
@@ -919,25 +919,25 @@ That choco fudge folded in is totes yum. <4>
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@href").text).to eq("#callout_required_title_CO1-1")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/@id").text).to eq("co_required_title_CO1-1")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@src").text).to eq("callouts/1.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@src").text).to eq("callouts/1.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[1]/img/@alt").text).to eq("1")
 
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@href").text).to eq("#callout_required_title_CO1-2")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/@id").text).to eq("co_required_title_CO1-2")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@src").text).to eq("callouts/2.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@src").text).to eq("callouts/2.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[2]/img/@alt").text).to eq("2")
 
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@href").text).to eq("#callout_required_title_CO1-3")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/@id").text).to eq("co_required_title_CO1-3")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@src").text).to eq("callouts/3.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@src").text).to eq("callouts/3.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[3]/img/@alt").text).to eq("3")
 			
 			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/@class").text).to eq("co")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/@href").text).to eq("#callout_required_title_CO1-4")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/@id").text).to eq("co_required_title_CO1-4")
-			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/img/@src").text).to eq("callouts/4.png")
+			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/img/@src").text).to eq("callouts/4.svg")
 			expect(html.xpath("//pre[@data-type='programlisting']/a[4]/img/@alt").text).to eq("4")
 		end
 
